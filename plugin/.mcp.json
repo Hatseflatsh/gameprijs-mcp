@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gameprijs": {
+      "type": "http",
+      "url": "https://gameprijs.nl/mcp"
+    }
+  }
+}
