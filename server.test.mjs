@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -45,4 +46,12 @@ test("works as a program over standard input and output", async () => {
   child.kill(); web.close();
   const lines = out.trim().split("\n").map((l) => JSON.parse(l));
   assert.deepEqual([lines[0].result.method, lines[1].error.code, lines[2].result.method], ["ping", -32700, "tools/list"]);
+});
+
+test("every manifest names the same version and address", () => {
+  const read = (name) => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
+  const { version } = read("./package.json"), address = "https://gameprijs.nl/mcp";
+  for (const name of ["./server.json", "./gemini-extension.json", "./.claude-plugin/plugin.json"]) assert.equal(read(name).version, version, name);
+  assert.equal(read("./server.json").remotes[0].url, address);
+  for (const name of ["./.mcp.json", "./gemini-extension.json"]) assert.equal(read(name).mcpServers.gameprijs.url, address, name);
 });
