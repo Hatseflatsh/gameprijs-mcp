@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nl.gameprijs/game-prices",
+  "title": "Gameprijs.nl",
+  "description": "Compare prices of games, consoles and gift cards in the Netherlands, checkout fees included",
+  "version": "1.0.0",
+  "websiteUrl": "https://gameprijs.nl/data",
+  "repository": {
+    "url": "https://github.com/Hatseflatsh/gameprijs-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gameprijs.nl/gameprijs-icon-01-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://gameprijs.nl/gameprijs-icon-01-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gameprijs.nl/mcp"
+    }
+  ]
+}
