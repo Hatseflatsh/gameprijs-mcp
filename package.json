@@ -1,17 +1,59 @@
 {
-  "name": "gameprijs-mcp",
-  "version": "1.0.1",
-  "private": true,
+  "name": "@gameprijs/mcp",
+  "version": "2.0.0",
+  "private": false,
   "license": "MIT",
   "description": "MCP server of Gameprijs.nl: prices of games, consoles and gift cards in the Netherlands, checkout fees included.",
   "type": "module",
-  "bin": { "gameprijs-mcp": "server.mjs" },
-  "files": ["server.mjs", "README.md", "LICENSE", "server.json", ".mcp.json", "llms-install.md", "logo.png", "gemini-extension.json", "GEMINI.md", ".claude-plugin", "plugin", "skills"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "gameprijs-mcp": "server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    ".mcp.json",
+    "llms-install.md",
+    "logo.png",
+    "gemini-extension.json",
+    "GEMINI.md",
+    ".claude-plugin",
+    "plugin",
+    "skills",
+    "manifest.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "author": "Linktool B.V. (https://gameprijs.nl)",
   "homepage": "https://gameprijs.nl/developers",
-  "repository": { "type": "git", "url": "git+https://github.com/Hatseflatsh/gameprijs-mcp.git" },
-  "bugs": { "url": "https://github.com/Hatseflatsh/gameprijs-mcp/issues" },
-  "keywords": ["mcp", "mcp-server", "model-context-protocol", "video-games", "game-prices", "price-comparison", "gift-cards", "ps5", "nintendo-switch", "steam", "netherlands"],
-  "scripts": { "test": "node --test server.test.mjs" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hatseflatsh/gameprijs-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hatseflatsh/gameprijs-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "video-games",
+    "game-prices",
+    "price-comparison",
+    "gift-cards",
+    "ps5",
+    "nintendo-switch",
+    "steam",
+    "netherlands"
+  ],
+  "scripts": {
+    "test": "node --test server.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "nl.gameprijs/game-prices"
 }

@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.4",
+  "name": "gameprijs",
+  "display_name": "Gameprijs.nl",
+  "version": "2.0.0",
+  "description": "Compare Dutch game, console and gift card prices including checkout costs. Search terms are sent to gameprijs.nl/mcp.",
+  "author": {"name": "Linktool B.V.", "url": "https://gameprijs.nl"},
+  "homepage": "https://gameprijs.nl/developers",
+  "documentation": "https://github.com/Hatseflatsh/gameprijs-mcp",
+  "support": "https://github.com/Hatseflatsh/gameprijs-mcp/issues",
+  "icon": "logo.png",
+  "license": "MIT",
+  "privacy_policies": ["https://gameprijs.nl/privacy-policy"],
+  "server": {
+    "type": "node",
+    "entry_point": "server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server.mjs"]
+    }
+  },
+  "tools_generated": true,
+  "compatibility": {"runtimes": {"node": ">=18.0.0"}}
+}

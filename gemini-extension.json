@@ -1,6 +1,6 @@
 {
   "name": "gameprijs",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "What a game, console or gift card costs in the Netherlands right now, checkout fees included. Read-only, no key.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
