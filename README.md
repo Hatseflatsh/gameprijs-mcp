@@ -2,6 +2,8 @@
 
 Ask your AI assistant what a game, console or gift card costs in the Netherlands right now, with the checkout fees included.
 
+[![Gameprijs.nl MCP server](https://glama.ai/mcp/servers/Hatseflatsh/gameprijs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Hatseflatsh/gameprijs-mcp)
+
 This is the MCP server of [Gameprijs.nl](https://gameprijs.nl), a Dutch price comparison site. It is remote, read-only and free, and it needs no key or account.
 
 ```
