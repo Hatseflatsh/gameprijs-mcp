@@ -57,3 +57,26 @@ test("every manifest names the same version and address", () => {
   const text = (name) => readFileSync(new URL(name, import.meta.url), "utf8");
   assert.equal(text("./plugin/skills/gameprijs/SKILL.md"), text("./skills/gameprijs/SKILL.md"), "the plugin and the extension carry the same skill");
 });
+
+test("Claude and npm use the same zero-dependency bridge", () => {
+  const pkg = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8"));
+  const m = JSON.parse(readFileSync(new URL("./manifest.json", import.meta.url), "utf8"));
+  assert.equal(pkg.name, "@gameprijs/mcp");
+  assert.equal(m.manifest_version, "0.4");
+  assert.equal(m.version, pkg.version);
+  assert.equal(pkg.private, false);
+  assert.equal(m.server.entry_point, pkg.bin['gameprijs-mcp']);
+  assert.deepEqual(m.server.mcp_config.args, ["${__dirname}/server.mjs"]);
+});
+
+test("forwards structured content, prompts and resources without changing them", async () => {
+  for (const method of ["resources/list","resources/read","prompts/list","tools/call"]) {
+    const sample = { jsonrpc:"2.0", id:5, result:{ structuredContent:{ total_eur:2.99 }, _meta:{"openai/outputTemplate":"ui://widget/price-card.html"} } };
+    const pass = createBridge({send: async (url, init) => {
+        assert.equal(url, "https://gameprijs.nl/mcp");
+        assert.equal(JSON.parse(init.body).method, method);
+        return reply(sample);
+    }});
+    assert.deepEqual(await pass({ jsonrpc:"2.0", id:5, method }), sample);
+  }
+});

@@ -140,3 +140,18 @@ Found a wrong price or a tool that does not work? [Open an issue](https://github
 ## License
 
 The code in this repository is available under the [MIT License](LICENSE). Gameprijs.nl is a site of Linktool B.V. in the Netherlands (KVK 95165703).
+
+## Desktop bundle and npm release
+
+The unsigned Claude Desktop bundle uses the same Node bridge as npm. Open the reviewed `.mcpb` in Claude Desktop and check its publisher and permissions. Every MCP request, including the query and client metadata, goes to [Gameprijs.nl](https://gameprijs.nl/privacy-policy). The bridge stores no credentials and needs no API key. Keep personal information out of queries.
+
+Run `npm test` and `npm pack --dry-run` before release. Generate a bundle from only the runtime files with the [MCPB CLI](https://github.com/modelcontextprotocol/mcpb).
+
+```sh
+staging=$(mktemp -d)
+cp manifest.json logo.png server.mjs LICENSE "$staging/"
+npx --yes @anthropic-ai/mcpb@2.1.2 validate manifest.json
+npx --yes @anthropic-ai/mcpb@2.1.2 pack "$staging" gameprijs-2.0.0.mcpb
+```
+
+Check the production endpoint's `tools/list`, `resources/list` and `prompts/list` before publishing. The remote service controls availability. With approval, sign in as an authorized maintainer of the gameprijs scope and run `npm publish --access public`. After publication, the stdio command is `npx -y @gameprijs/mcp@2.0.0`.
