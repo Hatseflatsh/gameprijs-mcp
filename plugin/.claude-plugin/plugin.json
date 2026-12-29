@@ -10,6 +10,9 @@
   "homepage": "https://gameprijs.nl/developers",
   "repository": "https://github.com/Hatseflatsh/gameprijs-mcp",
   "privacyPolicyUrl": "https://gameprijs.nl/privacy-policy",
+  "termsOfServiceUrl": "https://gameprijs.nl/algemene-voorwaarden",
+  "documentationUrl": "https://gameprijs.nl/developers",
+  "supportUrl": "https://github.com/Hatseflatsh/gameprijs-mcp/issues",
   "license": "MIT",
   "keywords": [
     "game-prices",
