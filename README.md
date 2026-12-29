@@ -33,8 +33,7 @@ gemini extensions install https://github.com/Hatseflatsh/gameprijs-mcp
 **Claude Code, as a plugin** (the server plus a skill that knows how to read the prices)
 
 ```
-/plugin marketplace add Hatseflatsh/gameprijs-mcp
-/plugin install gameprijs@gameprijs
+/plugin install gameprijs --marketplace Hatseflatsh/gameprijs-mcp
 ```
 
 **Cursor** (`.cursor/mcp.json`) and other clients with an `mcpServers` block

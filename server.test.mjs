@@ -51,7 +51,9 @@ test("works as a program over standard input and output", async () => {
 test("every manifest names the same version and address", () => {
   const read = (name) => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
   const { version } = read("./package.json"), address = "https://gameprijs.nl/mcp";
-  for (const name of ["./server.json", "./gemini-extension.json", "./.claude-plugin/plugin.json"]) assert.equal(read(name).version, version, name);
+  for (const name of ["./server.json", "./gemini-extension.json", "./plugin/.claude-plugin/plugin.json"]) assert.equal(read(name).version, version, name);
   assert.equal(read("./server.json").remotes[0].url, address);
-  for (const name of ["./.mcp.json", "./gemini-extension.json"]) assert.equal(read(name).mcpServers.gameprijs.url, address, name);
+  for (const name of ["./.mcp.json", "./plugin/.mcp.json", "./gemini-extension.json"]) assert.equal(read(name).mcpServers.gameprijs.url, address, name);
+  const text = (name) => readFileSync(new URL(name, import.meta.url), "utf8");
+  assert.equal(text("./plugin/skills/gameprijs/SKILL.md"), text("./skills/gameprijs/SKILL.md"), "the plugin and the extension carry the same skill");
 });
