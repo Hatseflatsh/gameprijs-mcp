@@ -1,6 +1,6 @@
 {
   "name": "gameprijs-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "license": "MIT",
   "description": "MCP server of Gameprijs.nl: prices of games, consoles and gift cards in the Netherlands, checkout fees included.",
@@ -9,7 +9,7 @@
   "files": ["server.mjs", "README.md", "LICENSE", "server.json", ".mcp.json", "llms-install.md", "logo.png"],
   "engines": { "node": ">=18" },
   "author": "Linktool B.V. (https://gameprijs.nl)",
-  "homepage": "https://gameprijs.nl/data#ai-assistent",
+  "homepage": "https://gameprijs.nl/developers",
   "repository": { "type": "git", "url": "git+https://github.com/Hatseflatsh/gameprijs-mcp.git" },
   "bugs": { "url": "https://github.com/Hatseflatsh/gameprijs-mcp/issues" },
   "keywords": ["mcp", "mcp-server", "model-context-protocol", "video-games", "game-prices", "price-comparison", "gift-cards", "ps5", "nintendo-switch", "steam", "netherlands"],

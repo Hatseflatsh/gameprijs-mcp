@@ -2,6 +2,8 @@
 
 Ask your AI assistant what a game, console or gift card costs in the Netherlands right now, with the checkout fees included.
 
+[![Gameprijs.nl MCP server](https://glama.ai/mcp/servers/Hatseflatsh/gameprijs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Hatseflatsh/gameprijs-mcp)
+
 This is the MCP server of [Gameprijs.nl](https://gameprijs.nl), a Dutch price comparison site. It is remote, read-only and free, and it needs no key or account.
 
 ```
@@ -107,7 +109,7 @@ All tools only read. Results carry structured data and the same data as text.
 
 ## Without MCP
 
-The same data is open as a plain API: [OpenAPI description](https://gameprijs.nl/openapi.json), [explanation in Dutch](https://gameprijs.nl/data). At most 60 requests a minute per address. You may use the data when you name Gameprijs.nl and link to the page of the game.
+The same data is open as a plain API without a key: [documentation](https://gameprijs.nl/developers), [OpenAPI description](https://gameprijs.nl/openapi.json). At most 60 requests a minute per address. You may use the data when you name Gameprijs.nl and link to the page of the game.
 
 ## In het Nederlands
 
