@@ -6,7 +6,7 @@
   "description": "MCP server of Gameprijs.nl: prices of games, consoles and gift cards in the Netherlands, checkout fees included.",
   "type": "module",
   "bin": { "gameprijs-mcp": "server.mjs" },
-  "files": ["server.mjs", "README.md", "LICENSE", "server.json", ".mcp.json", "llms-install.md", "logo.png"],
+  "files": ["server.mjs", "README.md", "LICENSE", "server.json", ".mcp.json", "llms-install.md", "logo.png", "gemini-extension.json", "GEMINI.md", ".claude-plugin", "skills"],
   "engines": { "node": ">=18" },
   "author": "Linktool B.V. (https://gameprijs.nl)",
   "homepage": "https://gameprijs.nl/developers",

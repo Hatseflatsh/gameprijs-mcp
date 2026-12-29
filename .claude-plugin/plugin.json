@@ -1,0 +1,11 @@
+{
+  "name": "gameprijs",
+  "description": "What a game, console or gift card costs in the Netherlands right now, checkout fees included",
+  "version": "1.0.1",
+  "author": { "name": "Gameprijs.nl", "url": "https://gameprijs.nl" },
+  "homepage": "https://gameprijs.nl/developers",
+  "repository": "https://github.com/Hatseflatsh/gameprijs-mcp",
+  "privacyPolicyUrl": "https://gameprijs.nl/privacy-policy",
+  "license": "MIT",
+  "keywords": ["game-prices", "price-comparison", "netherlands", "gift-cards", "free-games"]
+}

@@ -24,6 +24,19 @@ claude mcp add --transport http gameprijs https://gameprijs.nl/mcp
 
 **ChatGPT**: open [Plugins](https://chatgpt.com/plugins), press the plus button, choose *Add custom MCP server*, paste the address and choose *No authentication*. Whether you can add one depends on your plan.
 
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/Hatseflatsh/gameprijs-mcp
+```
+
+**Claude Code, as a plugin** (the server plus a skill that knows how to read the prices)
+
+```
+/plugin marketplace add Hatseflatsh/gameprijs-mcp
+/plugin install gameprijs@gameprijs
+```
+
 **Cursor** (`.cursor/mcp.json`) and other clients with an `mcpServers` block
 
 ```json

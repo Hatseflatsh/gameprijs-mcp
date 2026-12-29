@@ -1,0 +1,14 @@
+{
+  "name": "gameprijs",
+  "owner": { "name": "Gameprijs.nl", "url": "https://gameprijs.nl" },
+  "metadata": { "description": "Game, console and gift card prices in the Netherlands from Gameprijs.nl" },
+  "plugins": [
+    {
+      "name": "gameprijs",
+      "source": "./",
+      "description": "What a game, console or gift card costs in the Netherlands right now, checkout fees included",
+      "category": "shopping",
+      "homepage": "https://gameprijs.nl/developers"
+    }
+  ]
+}
