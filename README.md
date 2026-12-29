@@ -109,7 +109,7 @@ All tools only read. Results carry structured data and the same data as text.
 
 ## Without MCP
 
-The same data is open as a plain API: [OpenAPI description](https://gameprijs.nl/openapi.json), [explanation in Dutch](https://gameprijs.nl/data). At most 60 requests a minute per address. You may use the data when you name Gameprijs.nl and link to the page of the game.
+The same data is open as a plain API without a key: [documentation](https://gameprijs.nl/developers), [OpenAPI description](https://gameprijs.nl/openapi.json). At most 60 requests a minute per address. You may use the data when you name Gameprijs.nl and link to the page of the game.
 
 ## In het Nederlands
 

@@ -3,8 +3,8 @@
   "name": "nl.gameprijs/game-prices",
   "title": "Gameprijs.nl",
   "description": "Compare prices of games, consoles and gift cards in the Netherlands, checkout fees included",
-  "version": "1.0.0",
-  "websiteUrl": "https://gameprijs.nl/data",
+  "version": "1.0.1",
+  "websiteUrl": "https://gameprijs.nl/developers",
   "repository": {
     "url": "https://github.com/Hatseflatsh/gameprijs-mcp",
     "source": "github"
